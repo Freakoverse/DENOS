@@ -88,12 +88,10 @@ The Local Signer (NIP-LRS — Local Relay Signer) enables "Login with DENOS" on 
 |---------|--------|
 | Chrome / Edge | ✅ Works out of the box |
 | Firefox | ✅ Works out of the box |
-| Brave | ⚠️ Blocked by Shields — see fix below |
+| Brave | ✅ Works out of the box |
 | Safari | ❌ Blocks `ws://localhost` — use Chrome or Firefox instead |
 
-> **Other browsers** with similar security shields may also block the connection. If you don't see the "Login with DENOS" button on a supported site, your browser is likely blocking the local relay connection.
-
-**Brave fix:** Open the site where you want to use DENOS → click the **Brave Shields icon** (lion) in the address bar → **disable Shields** for that site. Reload the page and the "Login with DENOS" button should appear.
+Some browsers with strict security features may block the local connection needed for NIP-LRS. If you don't see the "Login with DENOS" button on a supported site, your browser is likely blocking the local relay connection.
 
 **Safari:** Safari strictly blocks insecure WebSocket connections (`ws://`) from HTTPS pages and there is no simple toggle to allow it. We recommend using **Chrome** or **Firefox** on macOS for the Local Signer feature. NIP-46 (Bunker) and NIP-UPV2 (Password Login) work on all browsers including Safari.
 
